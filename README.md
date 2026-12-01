@@ -15,3 +15,4 @@ Some of the solutions are clever some not so much, be warned :sweat_smile:
 | [2023 puzzles](https://adventofcode.com/2023) | [view my solutions in Rust](/2023/) | [![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)](/2023/) | |
 | [2024 puzzles](https://adventofcode.com/2024) | [view my solutions in Python](/2024/) | [![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)](/2024/) | |
 | [2025 puzzles](https://adventofcode.com/2025) | [view my solutions in Python](/2025/) | [![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)](/2025/) | |
+| [2026 puzzles](https://adventofcode.com/2026) | [view my solutions in C#](/2026/) | [![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)](/2026/) | :hourglass: |
