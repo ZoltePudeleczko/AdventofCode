@@ -180,6 +180,8 @@ Cargo.lock
 
 obj/
 
+*.DS_Store
+
 # Advent of Code - Input files and task descriptions
 # Per AoC rules, these should not be stored in version control
 **/inputs/
