@@ -4,5 +4,5 @@ Hey there! Ever since I've started working full-time mainly as C# developer I've
 
 So in this repo you will find all of my C# solutions for the Advent of Code 2026 challenges. Enjoy! 🎅
 
-![Stars](https://img.shields.io/badge/stars%20⭐-4-yellow)
-![Days Completed](https://img.shields.io/badge/days%20completed-2-red)
+![Stars](https://img.shields.io/badge/stars%20⭐-6-yellow)
+![Days Completed](https://img.shields.io/badge/days%20completed-3-red)
