@@ -62,7 +62,9 @@ try
     var instructions = reader.ReadLine() ?? "";
 
     Console.WriteLine($"Part I: {CalculateTravelDistance(instructions)}");
-    Console.WriteLine($"Part II: {CalculateTravelDistance(FindBestInstructionsOrder(instructions))}");
+    Console.WriteLine(
+        $"Part II: {CalculateTravelDistance(FindBestInstructionsOrder(instructions))}"
+    );
 }
 catch (IOException e)
 {

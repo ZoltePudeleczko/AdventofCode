@@ -22,5 +22,9 @@ catch (IOException e)
 
 var ordered = idsCounts.OrderByDescending(idWithCount => idWithCount.Value);
 
-Console.WriteLine($"Part I: {ordered.ElementAt(0).Key * ordered.ElementAt(1).Key * ordered.ElementAt(2).Key}");
-Console.WriteLine($"Part II: {ordered.ElementAt(ordered.Count() - 1).Key * ordered.ElementAt(ordered.Count() - 2).Key * ordered.ElementAt(ordered.Count() - 3).Key}");
+Console.WriteLine(
+    $"Part I: {ordered.ElementAt(0).Key * ordered.ElementAt(1).Key * ordered.ElementAt(2).Key}"
+);
+Console.WriteLine(
+    $"Part II: {ordered.ElementAt(ordered.Count() - 1).Key * ordered.ElementAt(ordered.Count() - 2).Key * ordered.ElementAt(ordered.Count() - 3).Key}"
+);
